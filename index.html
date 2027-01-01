@@ -12,15 +12,15 @@
   ul { padding-left: 22px; } li { margin: 6px 0; }
 </style></head><body><main>
 <h1>Atrium VR — Privacy Policy</h1>
-<p><i>Last updated: 31 December 2026</i></p>
-<p>Atrium VR is a media player for PICO headsets, made by AtriumVR (contact: thebannables@gmail.com). This policy explains what the app does with your data. In short: <b>nothing leaves your headset except the requests you ask it to make to your own media sources.</b></p>
+<p><i>Last updated: 1 January 2027</i></p>
+<p>Atrium VR is a media player for PICO headsets, made by AtriumVR (contact: thebannables@gmail.com). This policy explains what the app does with your data. In short: <b>nothing leaves your headset except the requests you ask it to make to your own media sources, and normal web traffic when you use the built-in browser.</b></p>
 <h2>What the app stores, and where</h2>
 <p>Everything below is stored <b>only on your headset</b>, inside the app's private storage. It is deleted when you uninstall the app.</p>
 <ul>
 <li><b>The sources you add</b>: server addresses, share names, folder paths and user names for headset storage, network shares (SMB), FTP, DLNA, Plex, Jellyfin, Emby, XBVR and GraphQL library servers.
 <li><b>Passwords and access tokens</b> for those sources. They are encrypted with a key held in the Android Keystore of your headset and never leave it, except to sign in to the source they belong to.
 <li><b>Your settings and viewing history</b>: picture settings, the room you chose, window positions, resume positions of videos from file sources, and the playlists you make (titles and file paths, never passwords or tokens).
-<li><b>Web browser data</b>: the pages you open in the built-in browser keep their cookies and site storage on the headset, like any browser, so you stay signed in to sites. The app remembers the last page you opened.
+<li><b>Web browser data</b>: the pages you open in the built-in browser keep their cookies and site storage on the headset, like any browser, so you stay signed in to sites. The app remembers the last page you opened and the bookmarks you make. You can clear the cookies and site data in the browser's menu.
 <li><b>A random app identifier</b> (a UUID created on first start). It is sent only to Plex, Jellyfin and Emby servers you add, which use it to tell your devices apart. It is not linked to you or your headset in any other way.
 </ul>
 <h2>Who the app talks to</h2>
@@ -29,13 +29,15 @@
 <li><b>plex.tv</b>, only when you choose "Link with plex.tv": to get a sign-in code and the list of your Plex servers. This is covered by Plex's own privacy policy.
 <li><b>Your local network</b>, when you search for DLNA servers (a standard SSDP discovery message).
 <li><b>Websites you open in the built-in browser</b>, as with any browser. For each site you open, the app sends that same site one extra request to see whether it is a video library server it can add for you (it asks the site's own address, nothing is sent anywhere else). Videos you send from a page to the player are fetched from their site, with that site's cookies.
+<li><b>Mozilla and Google, when you use the built-in browser.</b> The browser runs on Mozilla's engine, which protects you against dangerous sites and trackers like Firefox does. For that it downloads lists from Mozilla and from Google's Safe Browsing service, and if a page looks like one on the list it asks that service about it with a shortened, scrambled form of the address, not the address itself. The engine only starts when you open the browser.
 <li><b>Intiface Central</b>, only if you switch on "Sync scripts to a device" and connect: a local WebSocket connection on your own network.
 </ul>
-<p>The app has <b>no account, no analytics, no advertising, no crash reporting and no servers of its own</b>. We do not collect, receive, sell or share any personal data.</p>
+<p>Atrium itself has <b>no account, no analytics, no advertising, no crash reporting and no servers of its own</b>. We do not collect, receive, sell or share any personal data.</p>
 <h2>Permissions</h2>
 <ul>
 <li><b>Internet / network state</b>: to reach your media sources on your network.
 <li><b>Storage (read)</b>: only if you add "This headset" as a source, to list and play videos stored on the headset. The app asks for it at that moment.
+<li><b>Keep awake and audio settings</b>: used by the browser engine to play video and sound on web pages.
 <li><b>Hand tracking</b>: to let you control the app with your hands. Hand data is processed on the headset and not stored.
 </ul>
 <h2>Children</h2>
