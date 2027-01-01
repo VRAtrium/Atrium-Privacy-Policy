@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atrium VR 隐私政策</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fbfaf8; --fg: #1c1b20; --mute: #5d5a66; --acc: #b5651d; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0d0c11; --fg: #ece9f1; --mute: #a29dad; --acc: #ffb36b; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 21px; margin: 34px 0 8px; color: var(--acc); }
+  p, li { color: var(--fg); } i { color: var(--mute); font-style: normal; }
+  ul { padding-left: 22px; } li { margin: 6px 0; }
+  a { color: var(--acc); }
+</style></head><body><main>
+<h1>Atrium VR 隐私政策</h1>
+<p><i>最后更新：2027年1月1日 · <a href="./" lang="en">English</a></i></p>
+<p>Atrium VR 是一款适用于 PICO 头显的媒体播放器，由 AtriumVR 开发（联系方式：thebannables@gmail.com）。本政策说明本应用如何处理您的数据。简而言之：<b>除了您要求本应用向您自己的媒体来源发出的请求，以及您使用内置浏览器时产生的正常网络流量之外，没有任何数据会离开您的头显。</b></p>
+<h2>本应用存储哪些内容，存储在哪里</h2>
+<p>以下所有内容<b>仅存储在您的头显上</b>，位于本应用的私有存储空间内。卸载本应用时，这些内容会一并删除。</p>
+<ul>
+<li><b>您添加的来源</b>：头显存储、网络共享（SMB）、FTP、DLNA、Plex、Jellyfin、Emby、XBVR 和 GraphQL 媒体库服务器的服务器地址、共享名称、文件夹路径和用户名。
+<li><b>这些来源的密码和访问令牌</b>。它们使用保存在您头显的 Android Keystore 中的密钥加密，除用于登录其所属的来源外，绝不会离开您的头显。
+<li><b>您的设置和观看记录</b>：画面设置、您选择的观影环境、窗口位置、文件类来源中视频的续播位置，以及您创建的播放列表（仅包含标题和文件路径，绝不包含密码或令牌）。
+<li><b>网页浏览器数据</b>：与其他浏览器一样，您在内置浏览器中打开的网页会将 Cookie 和网站数据保存在头显上，以便您保持网站的登录状态。本应用会记住您上次打开的网页和您添加的书签。您可以在浏览器菜单中清除 Cookie 和网站数据。
+<li><b>随机应用标识符</b>（首次启动时生成的 UUID）。它只会发送给您添加的 Plex、Jellyfin 和 Emby 服务器，供其区分您的各个设备。除此之外，它不会以任何方式与您本人或您的头显相关联。
+</ul>
+<h2>本应用与谁通信</h2>
+<ul>
+<li><b>您自己的来源。</b>本应用仅连接您在本地网络中添加的服务器、共享和设备，用于列出和播放您的媒体，并在来源支持的情况下向其回传观看进度。
+<li><b>plex.tv</b>：仅当您选择“Link with plex.tv”（通过 plex.tv 关联）时，用于获取登录代码和您的 Plex 服务器列表。此过程适用 Plex 自己的隐私政策。
+<li><b>您的本地网络</b>：当您搜索 DLNA 服务器时，会发送一条标准的 SSDP 发现消息。
+<li><b>您在内置浏览器中打开的网站</b>，与任何浏览器相同。对于您打开的每个网站，本应用会向该网站额外发送一次请求，以判断它是否为可以为您添加的视频媒体库服务器（仅向该网站自身的地址查询，不会向其他任何地方发送内容）。您从网页发送到播放器的视频会从其所在网站获取，并使用该网站的 Cookie。
+<li><b>Mozilla 和 Google（当您使用内置浏览器时）。</b>浏览器基于 Mozilla 的引擎运行，它会像 Firefox 一样保护您免受危险网站和跟踪器的侵害。为此，它会从 Mozilla 和 Google 的安全浏览（Safe Browsing）服务下载列表；如果某个网页与列表中的条目相似，它会使用该网址经过缩短和加扰处理的形式向该服务查询，而不会发送网址本身。该引擎仅在您打开浏览器时启动。
+<li><b>Intiface Central</b>：仅当您开启“Sync scripts to a device”（将脚本同步到设备）并进行连接时，在您自己的网络内建立本地 WebSocket 连接。
+</ul>
+<p>Atrium 本身<b>没有账号、没有数据分析、没有广告、没有崩溃报告，也没有自己的服务器</b>。我们不会收集、接收、出售或共享任何个人数据。</p>
+<h2>权限</h2>
+<ul>
+<li><b>互联网 / 网络状态</b>：用于访问您网络中的媒体来源。
+<li><b>存储（读取）</b>：仅当您将“This headset”（此头显）添加为来源时，用于列出和播放存储在头显上的视频。本应用会在那时请求此权限。
+<li><b>保持唤醒和音频设置</b>：供浏览器引擎播放网页上的视频和声音。
+<li><b>手势追踪</b>：让您用双手控制本应用。手部数据在头显上处理，不会被存储。
+</ul>
+<h2>儿童</h2>
+<p>Atrium VR 播放由您自己控制的来源中的媒体，不会在知情的情况下收集任何人（包括儿童）的任何数据。</p>
+<h2>变更与联系方式</h2>
+<p>如本政策发生变更，新版本将在同一网址发布，并注明新的日期。如有疑问，请联系：thebannables@gmail.com。</p>
+</main></body></html>
